@@ -6,6 +6,7 @@ import Count from './Count'
 import LikeButton from './LikeButton'
 import LudoBoard from './LudoBoard'
 import ToDoList from './ToDoList'
+import Lottery from './Lottery.jsx'
 
 function App() {
   return (
@@ -14,7 +15,7 @@ function App() {
     <MsgBox name="sachin" textColor="yellow" /> */}
 
     {/* <ProductTab/> */}
-    <ToDoList />
+    <Lottery />
        </>
   )
 }

@@ -1,0 +1,15 @@
+.lotteryGame{
+    display: flex;
+    flex-direction: column;
+  justify-content: center; 
+  align-items: center;
+
+}
+
+.ticket{
+    border: 2px white solid;
+    border-radius: 1rem;
+    color: aliceblue;
+    width: 60%;
+   
+}
