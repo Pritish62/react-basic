@@ -1,26 +1,27 @@
 import { useState } from "react"
 import "./Lottery.css"
+import { Ticket } from "./Ticket";
 import { genRanNum, sum } from "./helper"
+import Button from "./Button.jsx"
 
-export default function Lottery() {
+export default function Lottery({n=3, winCondition}) {
 
-    let [ticket, setTicket] = useState(genRanNum(3));
-    let isWinning = sum(ticket) === 15;
+    let [ticket, setTicket] = useState(genRanNum(n));
+    let isWinning = winCondition(ticket);
 
     let newTicket = () => {
-        setTicket(genRanNum(3));
+        setTicket(genRanNum(n));
     }
     return (
         <div className="lotteryGame">
             <h1 style={{color: "white"}} >Lottery Game</h1>
             <div className="ticket">
-                <span>{ticket[0]}</span>
-                <span>{ticket[1]}</span>
-                <span>{ticket[2]}</span>
+                <Ticket ticket={ticket}/>
             </div>
             <br />
-            <button onClick={newTicket}>Buy New Ticket</button>
+            <Button newTicket={newTicket}/>
             <h3  style={{color: "white"}} >{isWinning && "congratulation you won"}</h3>
         </div>
     )
 }
+

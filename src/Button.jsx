@@ -1,7 +1,3 @@
-function doSomething(){
-    console.log("btn is clicked");
-};
-
-export default function Button() {
-    return <button onClick={doSomething}>click me</button>
+export default function Button({newTicket}) {
+    return <button onClick={newTicket}>Buy new Ticket</button>
 }
