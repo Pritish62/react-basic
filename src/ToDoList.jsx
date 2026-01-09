@@ -1,5 +1,6 @@
 import { useState } from "react"
 import { v4 as uuidv4 } from 'uuid';
+import './ToDoList.css'
 
 export default function ToDoList() {
     let [todos, settodos] = useState([{task: "sample task", id: uuidv4(), isDone: false} ]);
@@ -56,7 +57,7 @@ export default function ToDoList() {
     }
 
     return (
-        <div>
+        <div className="ToDoList">
             <input type="text" placeholder="write your task" value={newToDo} onChange={updateToDo} />
             <br />
             <button onClick={addNewTask}>Add Task</button>

@@ -1,6 +1,35 @@
-.comment{
-    color: aliceblue   ;
-    border: 2px wheat solid;
-    padding: 15px;
-    margin-bottom: 5px;
+.comment {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: #f0f4ff;
+    border: 2px solid #4a90e2;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.comment:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(74, 144, 226, 0.3);
+    border-color: #5ba3ff;
+}
+
+.comment span {
+    display: inline-block;
+}
+
+.comment span:first-child {
+    font-style: italic;
+    font-weight: 500;
+    color: #e8f0ff;
+}
+
+.comment span:last-child {
+    color: #b8d4ff;
+    font-weight: 600;
+    margin-top: 10px;
+    display: block;
 }

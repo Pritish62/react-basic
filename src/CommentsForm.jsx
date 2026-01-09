@@ -28,7 +28,7 @@ export default function ({addNewComment}) {
         <div className="CommentsForm">
             <form action="" onSubmit={handelSubmit}>
                 <label htmlFor="username">Your Username</label>
-                <br />
+              
                 <input
                     type="text"
                     id="username"
@@ -37,7 +37,7 @@ export default function ({addNewComment}) {
                     value={formData.username}
                     onChange={handelFormData} 
                     />
-                <br /><br />
+               
                 <label htmlFor="remark">Write remark </label>
                 <br />
                 <textarea
@@ -47,7 +47,7 @@ export default function ({addNewComment}) {
                     value={formData.remarks}
                     onChange={handelFormData}
                 ></textarea>
-                <br /><br />
+               
 
                 <label htmlFor="rating">Rate the Product</label>
                 <br />
@@ -60,7 +60,7 @@ export default function ({addNewComment}) {
                     onChange={handelFormData}
                     />
                     
-                <br /><br />
+              
 
                 <button>Add Comment</button>
             </form>

@@ -1,4 +1,5 @@
 import { useState } from "react"
+import './LudoBoard.css'
 
 export default function LudoBoard() {
     let [moves, setMoves] = useState({ Blue: 0, Yellow: 0, Red: 0, Green: 0 });
@@ -30,7 +31,7 @@ export default function LudoBoard() {
         })
     }
     return (
-        <div>
+        <div className="ludoboard">
         <h3>{arr}</h3>
             <p>Blue Moves ={moves.Blue}</p>
             <button onClick={updateBlue} style={{ backgroundColor: "blue" }}>+1</button>

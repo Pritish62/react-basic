@@ -1,0 +1,77 @@
+.ToDoList {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+}
+
+.ToDoList h4 {
+    color: #333;
+    margin: 15px 0;
+}
+
+.ToDoList input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+
+.ToDoList input:focus {
+    outline: none;
+    border-color: #4a90e2;
+}
+
+.ToDoList button {
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    margin: 5px 5px 5px 0;
+}
+
+.ToDoList button:hover {
+    background-color: #357abd;
+}
+
+.ToDoList hr {
+    margin: 15px 0;
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+.ToDoList ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.ToDoList li {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.ToDoList li span {
+    flex: 1;
+    min-width: 150px;
+}
+
+.ToDoList li button {
+    padding: 6px 12px;
+    font-size: 12px;
+    margin: 0;
+}

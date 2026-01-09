@@ -10,21 +10,21 @@ import Lottery from './Lottery.jsx'
 import { sum } from './helper.js'
 import CommentsForm from './CommentsForm.jsx'
 import Comment from './Comment.jsx'
+import Joke from './Joke.jsx'
 
 function App() {
   let winCondition =  (ticket) => {
-    return ticket.every((num) => num === ticket[0] )
+    return ticket.every((num) => ticket[0] === 0 )
     }
   return (
    <>
     {/* <MsgBox name="pritish" textColor="red" />
     <MsgBox name="sachin" textColor="yellow" /> */}
 
-    {/* <ProductTab/> */}
+    <LikeButton/>
     
-    {/* <Lottery n={3}   winCondition={winCondition}/>
-     */}
-     <Comment/>
+    
+    
        </>
   )
 }

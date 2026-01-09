@@ -1,3 +1,76 @@
-.CommentsForm{
+.CommentsForm {
     color: aliceblue;
+    background: linear-gradient(135deg, rgba(42, 82, 152, 0.1) 0%, rgba(30, 60, 114, 0.1) 100%);
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 30px;
+    border: 1px solid rgba(74, 144, 226, 0.3);
+}
+
+.CommentsForm form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.CommentsForm label {
+    font-weight: 600;
+    font-size: 14px;
+    color: #e8f0ff;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.CommentsForm input,
+.CommentsForm textarea {
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 2px solid rgba(74, 144, 226, 0.3);
+    color: #f0f4ff;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    transition: all 0.3s ease;
+}
+
+.CommentsForm input:focus,
+.CommentsForm textarea:focus {
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.12);
+    border-color: #4a90e2;
+    box-shadow: 0 0 12px rgba(74, 144, 226, 0.2);
+}
+
+.CommentsForm input::placeholder,
+.CommentsForm textarea::placeholder {
+    color: rgba(232, 240, 255, 0.5);
+}
+
+.CommentsForm textarea {
+    resize: vertical;
+    min-height: 100px;
+    font-family: inherit;
+}
+
+.CommentsForm button {
+    background: linear-gradient(135deg, #4a90e2 0%, #357abd 100%);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.CommentsForm button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(74, 144, 226, 0.4);
+    background: linear-gradient(135deg, #5ba3ff 0%, #4290e2 100%);
+}
+
+.CommentsForm button:active {
+    transform: translateY(0);
 }

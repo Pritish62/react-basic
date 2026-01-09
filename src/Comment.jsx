@@ -23,7 +23,7 @@ export default function Comment() {
                     <span>{comment.remarks}</span>
                     &nbsp;
                     <span>(rating= {comment.rating})</span>
-                    <br />
+                    
                     <span>@{comment.username}</span>
                     
                 </div>
