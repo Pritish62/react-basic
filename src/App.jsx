@@ -1,13 +1,15 @@
 import './App.css'
 import ProductTab from './productTab'
 import Button from './Button'
-import { Form } from './form'
+import  Form  from './FromChapter.jsx'
 import Count from './Count'
 import LikeButton from './LikeButton'
 import LudoBoard from './LudoBoard'
 import ToDoList from './ToDoList'
 import Lottery from './Lottery.jsx'
 import { sum } from './helper.js'
+import CommentsForm from './CommentsForm.jsx'
+import Comment from './Comment.jsx'
 
 function App() {
   let winCondition =  (ticket) => {
@@ -20,7 +22,9 @@ function App() {
 
     {/* <ProductTab/> */}
     
-    <Lottery n={3}   winCondition={winCondition}/>
+    {/* <Lottery n={3}   winCondition={winCondition}/>
+     */}
+     <Comment/>
        </>
   )
 }
